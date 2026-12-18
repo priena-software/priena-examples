@@ -1,15 +1,15 @@
 # Priena examples
 
-[Priena](https://priena.io) is a spreadsheet engine for web apps. You embed it in your app, and your users get the Excel interface they already know. You don't have to build your own table.
+[Priena](https://priena.io/?utm_source=github&utm_medium=readme) is a spreadsheet engine for web apps. You embed it in your app, and your users get the Excel interface they already know. You don't have to build your own table.
 
-<a href="https://priena.io/demo/">
+<a href="https://priena.io/demo/?utm_source=github&amp;utm_medium=readme">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/priena-dark.png" />
     <img src="docs/priena-light.png" alt="A Priena workbook with sheets of sample shipments and customers" />
   </picture>
 </a>
 
-**[Try the demo](https://priena.io/demo/)** · [Website](https://priena.io) · [Pricing](https://priena.io/pricing/) · [Blog](https://priena.io/blog/)
+**[Try the demo](https://priena.io/demo/?utm_source=github&utm_medium=readme)** · [Website](https://priena.io/?utm_source=github&utm_medium=readme) · [Pricing](https://priena.io/pricing/?utm_source=github&utm_medium=readme) · [Blog](https://priena.io/blog/?utm_source=github&utm_medium=readme)
 
 Priena suits apps where people work with tables every day, such as finance, operations and catalog tools.
 
@@ -74,4 +74,4 @@ npm run dev
 
 ## License
 
-The examples are under the [MIT License](LICENSE). Priena itself is proprietary and free to use in any product, commercial use included: see the [Priena SDK License](https://priena.io/license/).
+The examples are under the [MIT License](LICENSE). Priena itself is proprietary and free to use in any product, commercial use included: see the [Priena SDK License](https://priena.io/license/?utm_source=github&utm_medium=readme).
