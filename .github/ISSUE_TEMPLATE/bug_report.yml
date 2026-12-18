@@ -1,0 +1,27 @@
+name: Bug report
+description: Something in Priena or in an example does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: The steps that lead to it help most.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Priena version
+      placeholder: "@priena/react 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Framework and browser
+      placeholder: React 19, Chrome 140 on macOS
+  - type: textarea
+    id: code
+    attributes:
+      label: Code or a link to a small project

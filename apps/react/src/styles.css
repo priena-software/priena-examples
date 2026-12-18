@@ -1,0 +1,84 @@
+/* The page follows `data-theme` on the root, and the grid follows with it:
+   `color-scheme` picks its light or dark side, `--priena-*` its colors and
+   font. */
+:root {
+  --text: light-dark(#0a0a0a, #ededf0);
+  --muted: light-dark(#71717a, #85858f);
+  --line: light-dark(#e4e4e7, #2a2a31);
+  --raised: light-dark(#f4f4f5, #18181c);
+
+  --priena-brand: light-dark(#2563eb, #3ecf8e);
+  --priena-font-family: system-ui, sans-serif;
+
+  color-scheme: light;
+  background: light-dark(#ffffff, #09090b);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  block-size: 100dvh;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-block-end: 1px solid var(--line);
+}
+
+.logo {
+  flex: none;
+  inline-size: 92px;
+  block-size: 17px;
+  background: currentColor;
+  mask: url("/logo.svg") no-repeat;
+}
+
+.framework {
+  margin-inline-end: auto;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.switch {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.switch button {
+  padding: 5px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: 500 13px system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.switch button[aria-pressed="true"] {
+  background: var(--raised);
+  color: var(--text);
+}
+
+/* The grid fills the element around it. */
+.sheet {
+  flex: 1;
+  min-block-size: 0;
+}
+
+/* The element React mounts in adds no box of its own. */
+#root {
+  display: contents;
+}
