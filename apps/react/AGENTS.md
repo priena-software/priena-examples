@@ -11,7 +11,7 @@ Take every prop, column field and command from one of these two:
 
 ## Add Priena to an app
 
-1. Install `@priena/react` and `@priena/grid` at the same version. The app needs React 19.3 or a later 19.
+1. Install `@priena/react` and `@priena/grid` at the same version. The app needs React 17, 18 or 19.
 2. Import `@priena/grid/styles.css` once, in the file that starts the app (here `src/main.tsx`).
 3. Give the element around `<PrienaGrid />` a height. The grid fills that element, so with no height it shows nothing. Here it is `.sheet` in `src/styles.css`.
 4. Choose who keeps the data, by the table below.
