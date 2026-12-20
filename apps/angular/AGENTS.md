@@ -23,7 +23,7 @@ Take every prop, column field and command from one of these two:
 | --- | --- | --- |
 | `defaultRows`, or `defaultSheets` for several sheets | The grid | It copies the rows once. `onDataChange` reports an edit already made. Read the rows back with `getRows()` or `getSheets()` on the component, reached with `viewChild`. |
 | `rows`, or `sheets` for several sheets | The app | `onDataChange` asks for an edit. Apply it and pass a new `rows` array. Without `onDataChange` the grid is read-only. |
-| `source`, from `injectRemoteSource` | The server | The grid loads the rows on screen. `rowKey` and `onDataChange` go on the source. |
+| `source`, from `injectRemoteSource` | The server | In development: do not use it in an app yet. The grid loads the rows on screen. `rowKey` and `onDataChange` go on the source. |
 
 This example uses `defaultSheets`, so passing new `defaultRows` later changes nothing. If the app's own state must drive the grid, use `rows`.
 
