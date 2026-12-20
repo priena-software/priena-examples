@@ -52,7 +52,9 @@ export const Cities = () => (
 
 ## Examples
 
-Each folder is a small app of its own: a workbook with two sheets, a toolbar and a light and a dark theme. It needs nothing from the others, so you can copy it and start from there.
+Each folder is an app of its own. It needs nothing from the others, so you can copy it and start from there.
+
+Four examples show the same workbook, with two sheets, a toolbar and a light and a dark theme:
 
 | Framework | Example | Package |
 | --- | --- | --- |
@@ -60,6 +62,15 @@ Each folder is a small app of its own: a workbook with two sheets, a toolbar and
 | Vue | [apps/vue](apps/vue) | [@priena/vue](https://www.npmjs.com/package/@priena/vue) |
 | Angular | [apps/angular](apps/angular) | [@priena/angular](https://www.npmjs.com/package/@priena/angular) |
 | JavaScript | [apps/vanilla](apps/vanilla) | [@priena/grid](https://www.npmjs.com/package/@priena/grid) |
+
+Two examples show one case each, with the fewest options:
+
+| Case | Example | Package |
+| --- | --- | --- |
+| Controlled grid: your app keeps the rows in React state | [apps/react-controlled](apps/react-controlled) | [@priena/react](https://www.npmjs.com/package/@priena/react) |
+| Headless workbook: your code changes the data in Node.js, with no grid | [apps/headless](apps/headless) | [@priena/grid](https://www.npmjs.com/package/@priena/grid) |
+
+You run the React example with these commands:
 
 ```sh
 git clone https://github.com/priena-software/priena-examples.git

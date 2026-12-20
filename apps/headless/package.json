@@ -1,0 +1,14 @@
+{
+  "name": "priena-example-headless",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@priena/grid": "0.1.1"
+  }
+}
