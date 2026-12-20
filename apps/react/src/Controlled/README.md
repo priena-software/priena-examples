@@ -4,16 +4,18 @@ Your app keeps the rows in React state. The grid shows them and asks your app fo
 
 ## Run the example
 
+You run these commands in [`apps/react`](../..):
+
 ```sh
 npm install
 npm run dev
 ```
 
-The app runs at http://localhost:5173.
+The page is http://localhost:5173/controlled.
 
 ## How the app keeps the rows
 
-[`src/App.tsx`](src/App.tsx) passes two props to `PrienaGrid`:
+[`App.tsx`](App.tsx) passes two props to `PrienaGrid`:
 
 | Prop | What it does |
 | --- | --- |
@@ -34,7 +36,7 @@ If you add `rowKey`, the user can sort. `applyChange` must then apply `sortRows`
 npm install @priena/react @priena/grid
 ```
 
-1. You import `@priena/grid/styles.css` once, as [`src/main.tsx`](src/main.tsx) does.
+1. You import `@priena/grid/styles.css` once, as [`src/main.tsx`](../main.tsx) does.
 2. You give the element around `PrienaGrid` a height. If it has no height, you see nothing.
 3. You pass `rows` and `onDataChange`.
 

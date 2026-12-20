@@ -63,11 +63,11 @@ Four examples show the same workbook, with two sheets, a toolbar and a light and
 | Angular | [apps/angular](apps/angular) | [@priena/angular](https://www.npmjs.com/package/@priena/angular) |
 | JavaScript | [apps/vanilla](apps/vanilla) | [@priena/grid](https://www.npmjs.com/package/@priena/grid) |
 
-Two examples show one case each, with the fewest options:
+Two more show one case each, with the fewest options. The controlled grid is a page of the React example:
 
 | Case | Example | Package |
 | --- | --- | --- |
-| Controlled grid: your app keeps the rows in React state | [apps/react-controlled](apps/react-controlled) | [@priena/react](https://www.npmjs.com/package/@priena/react) |
+| Controlled grid: your app keeps the rows in React state | [apps/react/src/Controlled](apps/react/src/Controlled) | [@priena/react](https://www.npmjs.com/package/@priena/react) |
 | Headless workbook: your code changes the data in Node.js, with no grid | [apps/headless](apps/headless) | [@priena/grid](https://www.npmjs.com/package/@priena/grid) |
 
 You run the React example with these commands:

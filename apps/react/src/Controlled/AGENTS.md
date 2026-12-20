@@ -15,8 +15,8 @@ Take every prop, column field and command from one of these two:
 2. Import `@priena/grid/styles.css` once, in the file that starts the app (here `src/main.tsx`).
 3. Give the element around `<PrienaGrid />` a height. The grid fills that element, so with no height it shows nothing.
 4. Pass `rows` and `onDataChange`. Without `onDataChange` the grid is read-only.
-5. Apply every change to a copy of the rows and pass the copy as the new `rows`, as `applyChange` does in `src/App.tsx`.
-6. Run the app's type check and build (here `npm run build`), then open the page, edit a cell and undo the edit.
+5. Apply every change to a copy of the rows and pass the copy as the new `rows`, as `applyChange` does in `App.tsx`.
+6. Run the app's type check and build (here `npm run build` in `apps/react`), then open the page, edit a cell and undo the edit.
 
 ## Apply a change
 

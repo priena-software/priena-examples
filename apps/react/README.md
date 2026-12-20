@@ -1,15 +1,18 @@
 # Priena in React
 
-A workbook of two sheets, 1,000 sample shipments and their customers, with a light and a dark theme switched from the header.
+One app with a page for each scenario. The code of a scenario is in `src/<Scenario>/`, and no scenario imports from another.
 
-## Run it
+| Scenario | Page | What it shows |
+| --- | --- | --- |
+| [`Workbook`](src/Workbook) | http://localhost:5173/ | A workbook of two sheets with a toolbar and a light and a dark theme. The grid keeps the rows. |
+| [`Controlled`](src/Controlled) | http://localhost:5173/controlled | A grid whose rows your app keeps in React state. |
+
+## Run the example
 
 ```sh
 npm install
 npm run dev
 ```
-
-Then open http://localhost:5173.
 
 ## Add Priena to your own app
 
@@ -19,10 +22,7 @@ npm install @priena/react @priena/grid
 
 | File | What it has |
 | --- | --- |
-| [`src/App.tsx`](src/App.tsx) | the grid and what it is given |
-| [`src/Header.tsx`](src/Header.tsx) | the theme buttons |
-| [`src/sheets.ts`](src/sheets.ts) | the two sheets: columns, types, formats, a validation rule |
-| [`src/shipments.ts`](src/shipments.ts), [`src/customers.ts`](src/customers.ts) | the sample rows |
+| [`src/main.tsx`](src/main.tsx) | the import of Priena's stylesheet and the page of each scenario |
 | [`src/styles.css`](src/styles.css) | the theme: Priena's colors and font |
 
-Every option: [@priena/react on npm](https://www.npmjs.com/package/@priena/react).
+Every option: [All options](https://docs.priena.io/react/api/options/).
