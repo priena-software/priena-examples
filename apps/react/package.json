@@ -8,8 +8,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@priena/grid": "0.1.0",
-    "@priena/react": "0.1.0",
+    "@priena/grid": "0.1.1",
+    "@priena/react": "0.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

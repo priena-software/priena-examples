@@ -8,8 +8,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@priena/grid": "0.1.0",
-    "@priena/vue": "0.1.0",
+    "@priena/grid": "0.1.1",
+    "@priena/vue": "0.1.1",
     "vue": "^3.5.48"
   },
   "devDependencies": {

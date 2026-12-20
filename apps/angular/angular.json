@@ -15,7 +15,14 @@
             "browser": "src/main.ts",
             "index": "src/index.html",
             "tsConfig": "tsconfig.json",
-            "assets": [{ "glob": "**/*", "input": "public" }],
+            "assets": [
+              { "glob": "**/*", "input": "public" },
+              {
+                "glob": "query.worker.js",
+                "input": "node_modules/@priena/grid",
+                "output": "/"
+              }
+            ],
             "styles": ["src/styles.css"]
           },
           "configurations": {
