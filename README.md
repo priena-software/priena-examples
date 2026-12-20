@@ -15,9 +15,9 @@ Priena suits apps where people work with tables every day, such as finance, oper
 
 Priena stays fast on large data. It draws only the cells on screen. Loading rows from your server is in development.
 
-AI agents work in the same workbook as your users. An agent's changes follow your app's rules, and a person can undo them.
+Your code can run an AI agent's commands in the workbook your users see. Your app's rules allow or refuse each change, and a user can undo it.
 
-Priena works with React, Vue, Angular and plain JavaScript and has no dependencies.
+Priena works with React, Vue, Angular and plain JavaScript. `@priena/grid` has no dependencies.
 
 ## Quick start
 

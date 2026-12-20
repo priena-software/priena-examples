@@ -23,7 +23,7 @@ Take every prop, column field and command from one of these two:
 | --- | --- | --- |
 | `defaultRows`, or `defaultSheets` for several sheets | The grid | It copies the rows once. `onDataChange` reports an edit already made. Read the rows back with `getRows()` or `getSheets()` on the component, reached with `viewChild`. |
 | `rows`, or `sheets` for several sheets | The app | `onDataChange` asks for an edit. Apply it and pass a new `rows` array. Without `onDataChange` the grid is read-only. |
-| `source`, from `injectRemoteSource` | The server | In development: do not use it in an app yet. The grid loads the rows on screen. `rowKey` and `onDataChange` go on the source. |
+| `source`, from `injectRemoteSource` | The server | In development: do not use it in an app. The grid loads the rows on screen. `rowKey` and `onDataChange` go on the source. |
 
 This example uses `defaultSheets`, so passing new `defaultRows` later changes nothing. If the app's own state must drive the grid, use `rows`.
 
@@ -40,7 +40,7 @@ With `defaultSheets` or `sheets`, `onDataChange` goes on each sheet. Sheets that
 ## Angular
 
 - Callbacks are inputs: write `[onDataChange]="save"`. `(onDataChange)` does not work. Make `save` an arrow function in a field, so that `this` is the component.
-- If `node_modules/@priena/grid` has the file `query.worker.js`, copy it into the app with an entry in the build `assets` of `angular.json`: `{ "glob": "query.worker.js", "input": "node_modules/@priena/grid", "output": "/" }`. The grid then filters and searches off the page's main thread. Without it the results are the same, and a large sheet takes longer.
+- Copy `query.worker.js` of `@priena/grid` into the app with an entry in the build `assets` of `angular.json`, as this example does: `{ "glob": "query.worker.js", "input": "node_modules/@priena/grid", "output": "/" }`. With the file, the grid filters and searches off the page's main thread. Without it, the results are the same and a large sheet takes longer.
 
 ## Theme
 
