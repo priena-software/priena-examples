@@ -13,7 +13,7 @@
 
 Priena suits apps where people work with tables every day, such as finance, operations and catalog tools.
 
-Priena stays fast on large data. It draws only the cells on screen. Loading rows from your server is in development.
+Priena stays fast on large data. It draws only the cells on screen, and it can load rows from your server as users scroll. Rows loaded this way cannot be sorted, filtered or searched in the grid yet.
 
 Your code can run an AI agent's commands in the workbook your users see. Your app's rules allow or refuse each change, and a user can undo it.
 

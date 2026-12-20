@@ -25,4 +25,4 @@ npm install @priena/angular @priena/grid
 | [`src/app/shipments.ts`](src/app/shipments.ts), [`src/app/customers.ts`](src/app/customers.ts) | the sample rows |
 | [`src/styles.css`](src/styles.css) | the theme: Priena's colors and font |
 
-Every option: [@priena/angular on npm](https://www.npmjs.com/package/@priena/angular).
+Every option: [All options](https://docs.priena.io/angular/api/options/).

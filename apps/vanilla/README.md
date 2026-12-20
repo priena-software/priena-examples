@@ -25,4 +25,4 @@ npm install @priena/grid
 | [`src/shipments.js`](src/shipments.js), [`src/customers.js`](src/customers.js) | the sample rows |
 | [`src/styles.css`](src/styles.css) | the theme: Priena's colors and font |
 
-Every option: [@priena/grid on npm](https://www.npmjs.com/package/@priena/grid).
+Every option: [All options](https://docs.priena.io/javascript/api/options/).

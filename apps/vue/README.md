@@ -25,4 +25,4 @@ npm install @priena/vue @priena/grid
 | [`src/shipments.ts`](src/shipments.ts), [`src/customers.ts`](src/customers.ts) | the sample rows |
 | [`src/styles.css`](src/styles.css) | the theme: Priena's colors and font |
 
-Every option: [@priena/vue on npm](https://www.npmjs.com/package/@priena/vue).
+Every option: [All options](https://docs.priena.io/vue/api/options/).
